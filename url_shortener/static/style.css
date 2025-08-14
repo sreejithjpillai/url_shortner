@@ -1,0 +1,98 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+input {
+    padding: 12px;
+    width: 70%;
+    margin-right: 5px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border 0.3s ease;
+}
+
+input:focus {
+    border-color: #66a6ff;
+    outline: none;
+}
+
+button {
+    padding: 12px 18px;
+    border: none;
+    background: linear-gradient(135deg, #66a6ff, #4a90e2);
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #4a90e2, #357ABD);
+    transform: scale(1.05);
+}
+
+.result {
+    margin-top: 20px;
+    padding: 10px;
+    background: #f4f8ff;
+    border-radius: 6px;
+    border: 1px solid #d6e4ff;
+}
+
+.result a {
+    color: #4a90e2;
+    text-decoration: none;
+}
+
+.result a:hover {
+    text-decoration: underline;
+}
+
+table {
+    margin-top: 20px;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #f8faff;
+    color: #333;
+}
+
+td a {
+    color: #4a90e2;
+    text-decoration: none;
+    word-break: break-all;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
